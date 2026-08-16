@@ -17,15 +17,15 @@
 
 I'm a **Front-End Developer** focused on building modern, responsive and maintainable applications across web and mobile.
 
-I work mainly with **React and Next.js**, and I also build mobile experiences with **React Native + Expo**. My projects range from enterprise dashboards and management systems to media platforms, e-commerce interfaces and mobile applications.
+My work spans media platforms, enterprise dashboards, workflow systems, accommodation management and e-commerce products. I mainly build with **React and Next.js**, with additional experience in **React Native + Expo**.
 
-- ⚛️ Building production-oriented interfaces with **React / Next.js**
-- 📱 Developing cross-platform apps with **React Native / Expo**
-- 🧠 Working with server state, forms and app state using **React Query, Zustand, React Hook Form and Formik**
-- 🎨 Building RTL-friendly interfaces with **MUI, Tailwind CSS and modern UI systems**
-- 🔌 Integrating REST APIs with **Axios**
-- 🗓️ Experienced with **Jalali date/time workflows and Persian RTL products**
-- 🧩 Interested in reusable components, clean architecture and scalable frontend systems
+- ⚛️ React / Next.js application development
+- 🧠 TanStack Query, Zustand, React Hook Form and Formik
+- 🎨 MUI, Tailwind CSS and responsive RTL interfaces
+- 🔌 REST API integration with Axios
+- 🗓️ Persian RTL and Jalali date/time workflows
+- 📱 Cross-platform development with React Native / Expo
+- 🧩 Reusable components and scalable frontend architecture
 
 ---
 
@@ -33,19 +33,9 @@ I work mainly with **React and Next.js**, and I also build mobile experiences wi
 
 <div align="center">
 
-### Core
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,html,css,tailwind,materialui,sass,git,github,nodejs,pnpm,vscode&perline=8" alt="Tech Stack" />
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,html,css&perline=7" alt="Core technologies" />
-
-### UI & Styling
-
-<img src="https://skillicons.dev/icons?i=tailwind,materialui,sass&perline=6" alt="UI technologies" />
-
-### State, Data & Tooling
-
-<img src="https://skillicons.dev/icons?i=redux,git,github,nodejs,npm,pnpm,vscode&perline=7" alt="Tools" />
-
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
 <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" />
@@ -53,70 +43,31 @@ I work mainly with **React and Next.js**, and I also build mobile experiences wi
 <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
 <img src="https://img.shields.io/badge/Formik-2563EB?style=flat-square&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 
 </div>
 
 ---
 
-## 🚀 Selected Public Work
+## 🚀 Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🎬 WebShow · Public
+Modern media-oriented frontend built with React, Vite, MUI, Tailwind CSS, TanStack Query, Axios, Formik and Yup, with ongoing Next.js migration work.
 
-### 🎬 WebShow
+[**View WebShow →**](https://github.com/mostafaabediniback/webshow)
 
-A modern media-oriented frontend project evolving from React + Vite toward a **Next.js architecture**.
+### 🧭 TaskManager · Private / Preparing for Public Release
+Enterprise-style workflow and task management interface built with Next.js 15, React 19, MUI, TanStack Query, Zustand, React Hook Form, Yup, Husky and Commitlint.
 
-**Highlights**  
-`React` `Next.js` `MUI` `Tailwind` `React Query` `Axios` `Formik` `Yup`
+### 💳 Card Issuer Panel · Private
+Advanced TypeScript dashboard featuring React, MUI, TanStack Query, Zustand, JSON Forms, dynamic UI workflows and data visualization.
 
-[**View repository →**](https://github.com/mostafaabediniback/webshow)
+### 🛒 TechShop · Private
+E-commerce frontend built around Next.js with React Query, React Hook Form, Zustand and modern component-driven UI patterns.
 
-</td>
-<td width="50%" valign="top">
+### 🏨 Melli Residence · Private
+Large accommodation-management frontend featuring React/Vite, MUI, TanStack Query, Zustand, Jalali workflows, PDF/Excel/print features and API-driven management screens.
 
-### 🎓 Makeen
-
-A modern **Next.js + TypeScript** application with rich UI components and media-oriented features.
-
-**Highlights**  
-`Next.js` `TypeScript` `React` `MUI` `Tailwind` `Recharts` `Swiper`
-
-[**View repository →**](https://github.com/mostafaabediniback/makeen-1)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Sadaqa
-
-A cross-platform mobile application built with **Expo and React Native**.
-
-**Highlights**  
-`Expo` `React Native` `TypeScript` `React Query` `Zustand` `NativeWind`
-
-[**View repository →**](https://github.com/mostafaabediniback/my-app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎉 Makeen Birthday
-
-A React-based interactive web experience with export-oriented browser capabilities.
-
-**Highlights**  
-`React` `Vite` `MUI` `Tailwind` `html2canvas` `jsPDF`
-
-[**View repository →**](https://github.com/mostafaabediniback/makeenbirthday)
-
-</td>
-</tr>
-</table>
-
-> 🔒 I also work on private production and enterprise projects involving dashboards, workflow/task management, accommodation systems, card issuing panels and e-commerce platforms.
+> Private production repositories are listed to represent project scope and engineering experience. Source code remains private until publication-safe versions are prepared.
 
 ---
 
@@ -138,9 +89,7 @@ A React-based interactive web experience with export-oriented browser capabiliti
 ## 📈 Contribution Graph
 
 <div align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mostafaabediniback&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-
 </div>
 
 ---
