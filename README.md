@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Mostafa Abedini
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Front-End+Developer;React+%7C+Next.js+%7C+TypeScript;React+Native+%26+Expo;Building+modern+and+scalable+interfaces" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Front-End+Developer;React+%7C+Next.js+%7C+TypeScript;Enterprise+Dashboards+%26+Product+Interfaces;Building+modern+and+scalable+frontends" alt="Typing SVG" />
 
 <br/>
 
@@ -15,17 +15,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Front-End Developer** focused on building modern, responsive and maintainable applications across web and mobile.
+I'm a **Front-End Developer** focused on building maintainable, responsive and product-oriented web applications.
 
-My work spans media platforms, enterprise dashboards, workflow systems, accommodation management and e-commerce products. I mainly build with **React and Next.js**, with additional experience in **React Native + Expo**.
+My work includes **media platforms, enterprise dashboards, workflow systems, accommodation management and e-commerce products**. I primarily work with React and Next.js, with a strong focus on reusable components, API-driven flows, RTL products and scalable frontend architecture.
 
 - ⚛️ React / Next.js application development
 - 🧠 TanStack Query, Zustand, React Hook Form and Formik
 - 🎨 MUI, Tailwind CSS and responsive RTL interfaces
 - 🔌 REST API integration with Axios
 - 🗓️ Persian RTL and Jalali date/time workflows
-- 📱 Cross-platform development with React Native / Expo
-- 🧩 Reusable components and scalable frontend architecture
+- 📱 React Native / Expo experience
+- 🧩 Reusable components, clean structure and maintainable frontend systems
 
 ---
 
@@ -48,26 +48,96 @@ My work spans media platforms, enterprise dashboards, workflow systems, accommod
 
 ---
 
-## 🚀 Selected Work
+## 🚀 Selected Projects
 
-### 🎬 WebShow · Public
-Modern media-oriented frontend built with React, Vite, MUI, Tailwind CSS, TanStack Query, Axios, Formik and Yup, with ongoing Next.js migration work.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[**View WebShow →**](https://github.com/mostafaabediniback/webshow)
+### 🎬 WebShow
 
-### 🧭 TaskManager · Private / Preparing for Public Release
-Enterprise-style workflow and task management interface built with Next.js 15, React 19, MUI, TanStack Query, Zustand, React Hook Form, Yup, Husky and Commitlint.
+**Public Project**
 
-### 💳 Card Issuer Panel · Private
-Advanced TypeScript dashboard featuring React, MUI, TanStack Query, Zustand, JSON Forms, dynamic UI workflows and data visualization.
+Media-oriented frontend with reusable UI, API-driven flows and ongoing Next.js migration work.
 
-### 🛒 TechShop · Private
-E-commerce frontend built around Next.js with React Query, React Hook Form, Zustand and modern component-driven UI patterns.
+`React` `Next.js` `Vite` `MUI` `Tailwind` `React Query` `Axios`
 
-### 🏨 Melli Residence · Private
-Large accommodation-management frontend featuring React/Vite, MUI, TanStack Query, Zustand, Jalali workflows, PDF/Excel/print features and API-driven management screens.
+[**View repository →**](https://github.com/mostafaabediniback/webshow)
 
-> Private production repositories are listed to represent project scope and engineering experience. Source code remains private until publication-safe versions are prepared.
+</td>
+<td width="50%" valign="top">
+
+### 🧭 TaskManager
+
+**Private Project**
+
+Enterprise-style workflow and task management interface with authentication, RBAC and scalable dashboard architecture.
+
+`Next.js 15` `React 19` `MUI` `React Query` `Zustand` `React Hook Form`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Card Issuer Panel
+
+**Private Project**
+
+Advanced TypeScript dashboard with dynamic forms, complex data workflows and visualization-heavy interfaces.
+
+`TypeScript` `React` `MUI` `React Query` `Zustand` `JSON Forms` `Charts`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 TechShop
+
+**Private Project**
+
+Modern e-commerce frontend with product workflows, state management and reusable commerce UI patterns.
+
+`Next.js` `React` `React Query` `React Hook Form` `Zustand` `Tailwind`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏨 Melli Residence
+
+**Private Project**
+
+Accommodation-management frontend with booking flows, authentication, Jalali workflows and operational reporting features.
+
+`React` `Vite` `MUI` `React Query` `Zustand` `Jalali` `PDF / Excel / Print`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 Production Work
+
+Some projects remain private because they contain production integrations, internal endpoints and organization-specific implementation details.
+
+I keep the code private while still showcasing the engineering scope and technologies used.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 What I Build
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Enterprise_Dashboards-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Workflow_Systems-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Media_Platforms-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/E--commerce-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RTL_Products-111827?style=for-the-badge" />
+
+</div>
 
 ---
 
